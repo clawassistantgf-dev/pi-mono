@@ -1,6 +1,6 @@
 {
 	"name": "@mariozechner/pi-mom",
-	"version": "0.70.6",
+	"version": "0.73.0",
 	"description": "Slack bot that delegates messages to the pi coding agent",
 	"type": "module",
 	"bin": {
@@ -27,10 +27,10 @@
 		"prepublishOnly": "npm run clean && npm run build"
 	},
 	"dependencies": {
-		"@anthropic-ai/sandbox-runtime": "^0.0.16",
-		"@mariozechner/pi-agent-core": "^0.70.6",
-		"@mariozechner/pi-ai": "^0.70.6",
-		"@mariozechner/pi-coding-agent": "^0.70.6",
+		"@anthropic-ai/sandbox-runtime": "^0.0.26",
+		"@mariozechner/pi-agent-core": "^0.73.0",
+		"@mariozechner/pi-ai": "^0.73.0",
+		"@mariozechner/pi-coding-agent": "^0.73.0",
 		"typebox": "^1.1.24",
 		"@slack/socket-mode": "^2.0.0",
 		"@slack/web-api": "^7.0.0",

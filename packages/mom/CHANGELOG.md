@@ -2,17 +2,15 @@
 
 ## [Unreleased]
 
-### Fixed
-
-- Deduplicate `app_mention` vs `message` for the same Slack message (`channel:ts` claim) so @mentions do not run the agent twice.
-
 ### Changed
 
+- Package version **`0.73.0`**; dependencies aligned with `@mariozechner/pi-agent-core`, `pi-ai`, and `pi-coding-agent` for current monorepo.
+- Slack conversation UX enabled by default: reply in user thread, tracked threads (`tracked-threads.json`), status reactions (`hourglass_flowing_sand` → done/error), and thread status line (“On it” / “Done”). Set `MOM_SLACK_LEGACY_THREAD_UX=1` or set individual `MOM_*` flags to `0` to restore the previous upstream defaults.
 - Default Slack tool threads are compact: `read` omits file body (one line); other tools truncate long results. Set `MOM_SLACK_FULL_TOOL_RESULTS=1` for the previous verbose dumps.
 
 ### Sync
 
-- Merged upstream `badlogic/pi-mono` `main` at [`156a9052`](https://github.com/badlogic/pi-mono/commit/156a9052) (2026-04-30).
+- Merged upstream `badlogic/pi-mono` `main` at [`15aa3135`](https://github.com/badlogic/pi-mono/commit/15aa313501ec7167241077adb28e5b1aab2c5505) (packages/mom absent upstream; preserved from fork and reconciled).
 
 ## [0.70.6] - 2026-04-28
 
