@@ -1,5 +1,12 @@
 # Fork and Git remotes
 
+## Policy — no PRs to badlogic
+
+For **this fork** (`clawassistantgf-dev/pi-mono`), **do not open pull requests** against **`badlogic/pi-mono`**. Work stays on **`origin`** only:
+
+- **`git push`** targets **`origin`** (your fork URL), never the upstream repo.
+- Take changes **from** upstream with **`git fetch upstream`** and **`git merge upstream/main`** (or rebase), then **`git push origin <branch>`**. That is consumption only, not an outbound PR.
+
 ## Clone-only (no fork yet)
 
 A single remote named `origin` pointing at `https://github.com/badlogic/pi-mono.git` is normal. Update with:
